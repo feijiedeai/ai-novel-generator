@@ -1,0 +1,99 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "AI小说生成器",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/novel/detail",
+      "style": {
+        "navigationBarTitleText": "作品详情"
+      }
+    },
+    {
+      "path": "pages/create/index",
+      "style": {
+        "navigationBarTitleText": "创建作品",
+        "navigationBarBackgroundColor": "#ffffff"
+      }
+    },
+    {
+      "path": "pages/editor/index",
+      "style": {
+        "navigationBarTitleText": "章节编辑"
+      }
+    },
+    {
+      "path": "pages/ai-generate/index",
+      "style": {
+        "navigationBarTitleText": "AI创作"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    },
+    {
+      "path": "pages/template/index",
+      "style": {
+        "navigationBarTitleText": "模板市场"
+      }
+    },
+    {
+      "path": "pages/statistics/index",
+      "style": {
+        "navigationBarTitleText": "写作统计"
+      }
+    },
+    {
+      "path": "pages/worldview/index",
+      "style": {
+        "navigationBarTitleText": "世界观管理"
+      }
+    },
+    {
+      "path": "pages/characters/index",
+      "style": {
+        "navigationBarTitleText": "角色管理"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "AI小说生成器",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f5f5f5"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4A90E2",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/icons/home.png",
+        "selectedIconPath": "static/icons/home-active.png"
+      },
+      {
+        "pagePath": "pages/ai-generate/index",
+        "text": "AI创作",
+        "iconPath": "static/icons/ai.png",
+        "selectedIconPath": "static/icons/ai-active.png"
+      },
+      {
+        "pagePath": "pages/my/index",
+        "text": "我的",
+        "iconPath": "static/icons/user.png",
+        "selectedIconPath": "static/icons/user-active.png"
+      }
+    ]
+  },
+  "uniIdRouter": {}
+}
